@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Meet Your Guide</title>
+    <link rel="icon" href="images/logo.jpg" type="image/jpeg">
     <link rel="stylesheet" href="style.css">
 </head>
 <body class="guide-page">        
@@ -12,9 +13,7 @@
             <ul class="nav-links">
                 <li><a href="meet-your-guide.html">Meet Your Guide</a></li>
                 <li><a href="travel-gear.html">Travel Gear</a></li>
-                <div class="logo">
-                    <li><a href="index.html"></a></li>
-                </div>
+                <li class="logo"><a href="index.html" aria-label="Unlock the World Home"></a></li>
                 <li><a href="destinations.html">Destinations</a></li>
                 <li><a href="field-notes.html">Field Notes</a></li>
             </ul>
@@ -24,19 +23,19 @@
     <div class="polaroid">
         <div class="polaroid-wrap">
             <div class="guide-photo">
-                <img src="images/guide-photo.jpg" alt="Meet the Tour Guide" class="user-photo" aria-hidden="true">
+                <img src="images/tour-guide.jpg" alt="Portrait the tour guide Amanda" class="user-photo">
             </div>
             <img src="images/polaroid.jpg" alt="makeshift polaroid" class="photo-frame">
             <p class="polaroid-caption">Tour Guide: Amanda</p>
         </div>
     </div>
     <section class="departure-board">
-        <header class="board-heading">
+        <div class="board-heading">
             <div class="title">
-                <h1>DEPATURES | ORIGINS</h1>
+                <h1>DEPARTURES | ORIGINS</h1>
             </div>
             <span class="clock">GATE 2017 | DELAYED</span>
-        </header>
+        </div>
         <div class="board-column" aria-hidden="true">
             <span>STOP</span>
             <span>DESTINATION</span>
@@ -47,35 +46,39 @@
                 <span class="flight-num">CA1025</span>
                 <div class="flight-info">
                     <strong class="destination">PRE-BOARDING</strong>
-                    <p class="details"> I didn't grow up a well-rounded traveler, but a last-minute border crossing in 2017 immediately sparked a love for global traveling. Get a peak inside my camera roll here:
-                        <a href="destinations.html" class="destination-link">Film Roll</a>
+                    <p class="details"> I didn't grow up a well-rounded traveler, but a last-minute border crossing in 2017 immediately sparked a love for global traveling. Get a peek inside my camera roll here:
+                        <a href="destinations.html" class="board-link destination-link">Film Roll</a>
                     </p>
-                    </a>
                 </div>
-                <span class="status-boarding">BOARDING</span>
+                <span class="status status-boarding">BOARDING</span>
             </li>
             <li class="flight-row">
                 <span class="flight-num">EN0126</span>
                 <div class="flight-info">
                     <strong class="destination">DOORS CLOSING</strong>
                     <p class="details">With each destination I have left a piece of myself there, and in return brought a lesson home. Learn about the highlights and takeaways here:
-                        <a href="field-notes.html" class="notes-link">Field Notes</a>
+                        <a href="field-notes.html" class="board-link notes-link">Field Notes</a>
                     </p>
                 </div>
-                <span class="status-final">FINAL BOARDING CALL</span>
+                <span class="status status-final">FINAL BOARDING CALL</span>
             </li>
             <li class="flight-row">
                 <span class="flight-num">BA0419</span>
                 <div class="flight-info">
                     <strong class="destination">GATE CLOSED</strong>
                     <p class="details">Since becoming an avid traveler lessons aren't the only thing I have gained insight on. Browse my personal recommendations to make traveling easier here:
-                        <a href="travel-gear.html" class="gear-link">Travel Gear</a>
+                        <a href="travel-gear.html" class="board-link gear-link">Travel Gear</a>
                     </p>
                 </div>
-                <span class="status-departed">DEPARTED</span>
+                <span class=" status status-departed">DEPARTED</span>
             </li>
         </ol>
     </section>
 </main>
+
+<footer>
+        <p>&copy; 2026 Unlock the World. All rights reserved.</p>
+</footer>
+
 </body>
 </html>
