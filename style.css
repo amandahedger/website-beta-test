@@ -898,10 +898,10 @@ body.field-notes-page {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 48px; /* Exceeds 46px mobile touch target requirement */
+  min-height: 48px; 
   padding: 0.75rem 1.35rem;
-  background-color: #18211b;
-  color: #f5f0e6; /* 14.5:1 contrast ratio */
+  background-color: #0e1b13;
+  color: #692626;
   font-family: ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace;
   font-size: 0.9rem;
   font-weight: 700;
