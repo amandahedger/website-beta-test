@@ -13,7 +13,7 @@
             <ul class="nav-links">
                 <li><a href="meet-your-guide.html">Meet Your Guide</a></li>
                 <li><a href="travel-gear.html">Travel Gear</a></li>
-                <li class="logo"><a href="index.html" aria-label="Unlock the World Home"></a></li>
+                <li class="logo"><a href="index.html"></a></li>
                 <li><a href="destinations.html">Destinations</a></li>
                 <li><a href="field-notes.html">Field Notes</a></li>
             </ul>
@@ -25,14 +25,71 @@
             <div class="postcard">
                 <div class="postcard-content">AIR MAIL<br>POSTCARD</div>
                 <h1><i>Where the cursor is your passport, and I'm your guide!</i></h1>
-                <p><i>Explore the beauty of different cultures, landscapes, and experiences through my eyes. Dive into my travel photography, read personal journal entries from the road, and browse my LTK for the gear that makes travel enjoyable.</i></p>
+                <p><i>Explore the beauty of different cultures, landscapes, and experiences through my eyes. Dive into my travel photography, read personal journal entries from the road, and browse my personal collection for the gear that makes travel enjoyable.</i></p>
                 <a href="meet-your-guide.html" class="cta-btn">Meet Your Guide</a>
             </div>
         </section>
+
+        <p class="scroll-cue">
+        Have a favorite destination of your own? Scroll down to mail your postcard &darr;
+        </p>
+
+        <section aria-labelledby="submit-heading" class="community-section">
+        <h2 id="submit-heading">Where Should We Go?</h2>
+        <p>Have a hidden gem? Whether you have been there or it's a bucket list location, submit your perfect destination to add a postcard to the board!</p>
+
+        <form id="community-rec-form" class="rec-form" novalidate>
+            <div class="form-group">
+                <label for="sender-name">Your Name (ex. John S.) <span class="required-mark" aria-hidden="true">*</span></label>
+                <input type="text" id="sender-name" name="senderName" required autocomplete="name">   
+            </div>
+            <div class="form-group">
+                <label for="rec-destination">Destination (City & Country) <span class="required-mark" aria-hidden="true">*</span></label>
+                <input type="text" id="rec-destionation" name="recDestination" required placeholder="ex. Tokyo, Japan">
+            </div>
+            <div class="form-group">
+                <label for="rec-category">Vacation Type</label>
+                <select id="rec-category" name="recCategory">
+                    <option value="Beachfront">Beachfront</option>
+                    <option value="City">City</option>
+                    <option value="Mountainside">Mountainside</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="rec-feature">What About this Place Got Your Interest?</label>
+                <select id="rec-feature" name="recFeature">
+                    <option value="History & Culture">History & Culture</option>
+                    <option value="Scenic Landmarks">Scenic Landmarks</option>
+                    <option value="Food & Entertainment">Food & Entertainment</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="rec-tip">Drop Your Top Recommendation or Must-Do for this Destination <span class="required-mark" aria-hidden="true">*</span> </label>
+                <textarea id="rec-tip" name="recTip" rows="5" required placeholder="Share your favorite/dream spot, local restaurant, or advice..."></textarea>
+            </div>
+            <div class="form-group">
+                <label for="rec-gear">Essential Gear Item</label>
+                <input type="text" id="rec-gear" name="recGear" placeholder="ex. Collaspible Water Bottle">
+            </div>
+
+            <button type="submit" class="btn-submit">Mail My Postcard</button>
+        </form>
+
+        <div id="form-status" role="status" aria-live="polite" class="status-message"></div>
+        <div id="community-feed" class="community-feed" aria-label="Recommendations From Other Travelers">
+            <h3>Traveler Postcards</h3>
+            <article class="rec-card">
+                <h4>Grindavík, Iceland <span class="type-tag">Scenic Landmarks</span> </h4>
+                <p>Take a dip in the Blue Lagoon, but make sure to not get your hair wet. Then enjoy dinner at the Lava Restaurant and request a wake-up call to see the Northern Lights.</p>
+                <p class="rec-meta"><strong>Travel Essential:</strong> Softshell windproof jacket; <em>Submitted by: Amanda H.</em></p>
+            </article>
+        </div>
+    </section>
     </main>
 
     <footer>
         <p>&copy; 2026 Unlock the World. All rights reserved.</p>
     </footer>
+    <script src="recommendations.js"></script>
 </body>
 </html>
