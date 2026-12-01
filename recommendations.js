@@ -9,12 +9,14 @@ if (recForm) {
     const nameInput = document.getElementById('sender-name');
     const destInput = document.getElementById('rec-destination');
     const categoryInput = document.getElementById('rec-category');
+    const featureInput = document.getElementById('rec-feature'); // Added
     const tipInput = document.getElementById('rec-tip');
     const gearInput = document.getElementById('rec-gear');
 
     const name = nameInput.value.trim();
     const destination = destInput.value.trim();
     const category = categoryInput.value;
+    const feature = featureInput.value; // Added
     const tip = tipInput.value.trim();
     const gear = gearInput.value.trim() || 'Comfortable walking shoes';
 
@@ -38,7 +40,7 @@ if (recForm) {
       return;
     }
 
-    // Build the new postcard safely
+    // Build the new postcard safely (Updated to match Amanda H.'s card)
     const article = document.createElement('article');
     article.className = 'rec-card';
 
@@ -46,8 +48,8 @@ if (recForm) {
     heading.textContent = `${destination} `;
 
     const tag = document.createElement('span');
-    tag.className = 'vibe-tag';
-    tag.textContent = category;
+    tag.className = 'type-tag';
+    tag.textContent = `${category} • ${feature}`;
     heading.appendChild(tag);
 
     const tipPara = document.createElement('p');
@@ -55,11 +57,11 @@ if (recForm) {
 
     const metaPara = document.createElement('p');
     metaPara.className = 'rec-meta';
-    metaPara.innerHTML = `<strong>Must-Pack Gear:</strong> `;
-    metaPara.appendChild(document.createTextNode(`${gear} • `));
+    metaPara.innerHTML = `<strong>Travel Essential:</strong> `;
+    metaPara.appendChild(document.createTextNode(`${gear}; `));
 
     const authorEm = document.createElement('em');
-    authorEm.textContent = `Submitted by ${name}`;
+    authorEm.textContent = `Submitted by: ${name}`;
     metaPara.appendChild(authorEm);
 
     article.appendChild(heading);
